@@ -12,5 +12,23 @@
     "imageUrl": "/projects_images/api-rest-40k.png",
     "category": "Backend"
 
+ },
+ {
+    "title": "Whatsapp bot (english and spanish)",
+    "githubUsername": "JJ343",
+    "repoName": "Whatsapp-bot",
+    "description": [
+    "Production-shaped demo of how I build a WhatsApp bot:",
+     "zero-I/O pure logic (process_message fully unit-tested)",
+     ", tiny explicit state machine (multi-step quote flow + human handoff),",
+     "data-driven i18n via single TEXTS[lang] dict, Flask webhook that never",
+      "fails Meta (always 200), and MOCK-by-default client that prints to console",
+      "when WHATSAPP_TOKEN is missing. Includes interactive reply buttons,",
+      "demo.py --scripted terminal demo, and 8 unit tests."
+    ],
+    "tags": ["python", "Flask", "WhatsApp API", "i18n"],
+    "imageUrl": "/projects_images/wp-bot.jpg",
+    "category": "Bot"
+
  }
 ]
