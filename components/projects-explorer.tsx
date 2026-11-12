@@ -32,6 +32,7 @@ export function ProjectsExplorer({ categories }: ProjectsExplorerProps) {
             project.description,
             project.repoName,
             ...(project.tags ?? []),
+            ...(project.categories ?? []),
           ]
             .join(" ")
             .toLowerCase();
