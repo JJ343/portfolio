@@ -7,7 +7,7 @@ export type Project = {
   description: string;
   imageUrl: string;
   tags?: string[];
-  category?: string;
+  categories?: string[];
 };
 
 type RawProject = Omit<Project, "description"> & {
@@ -31,7 +31,7 @@ export const allProjects: Project[] = (rawProjects as RawProject[]).map(
 
 export function getFeaturedProjects(): Project[] {
   return allProjects
-    .filter((project) => project.category === "featured")
+    .filter((project) => project.categories?.includes("featured"))
     .slice(0, FEATURED_LIMIT);
 }
 
@@ -45,12 +45,16 @@ export function getProjectsByCategory(): ProjectCategory[] {
   const byCategory = new Map<string, Project[]>();
 
   for (const project of allProjects) {
-    const name = project.category ?? "other";
-    if (!byCategory.has(name)) {
-      byCategory.set(name, []);
-      order.push(name);
+    const names = project.categories?.length
+      ? project.categories
+      : ["other"];
+    for (const name of names) {
+      if (!byCategory.has(name)) {
+        byCategory.set(name, []);
+        order.push(name);
+      }
+      byCategory.get(name)?.push(project);
     }
-    byCategory.get(name)?.push(project);
   }
 
   return order
