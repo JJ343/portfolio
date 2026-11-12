@@ -30,5 +30,21 @@
     "imageUrl": "/projects_images/wp-bot.jpg",
     "category": "Bot"
 
+ },
+ {
+    "title": "LeFiru:Security Analyzer",
+    "githubUsername": "JJ343",
+    "repoName": "LeFiru-Security-Analyzer",
+    "description": [
+    "Security analysis tool for Excel and Python files. Detects integrity, ", 
+    "security & traceability risks, generates compliance status, and produces JSON",
+     "+ LaTeX/PDF reports. Supports static and COM Excel analysis, Python bytecode/executable" ,
+     "inspection, and customizable test suites. CLI and GUI support."
+
+    ],
+    "tags": ["python", "Cibersecurity", "Excel", "Visual Basic Advaced"],
+    "imageUrl": "/projects_images/Lefiru-security-analyzer.png",
+    "category": "Cybersecurity"
+
  }
 ]
