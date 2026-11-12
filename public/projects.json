@@ -18,13 +18,7 @@
     "githubUsername": "JJ343",
     "repoName": "Whatsapp-bot",
     "description": [
-    "Production-shaped demo of how I build a WhatsApp bot:",
-     "zero-I/O pure logic (process_message fully unit-tested)",
-     ", tiny explicit state machine (multi-step quote flow + human handoff),",
-     "data-driven i18n via single TEXTS[lang] dict, Flask webhook that never",
-      "fails Meta (always 200), and MOCK-by-default client that prints to console",
-      "when WHATSAPP_TOKEN is missing. Includes interactive reply buttons,",
-      "demo.py --scripted terminal demo, and 8 unit tests."
+    "Production-shaped demo of how I build a WhatsApp bot: zero-I/O pure logic (process_message fully unit-tested), tiny explicit state machine (multi-step quote flow + human handoff), data-driven i18n via single TEXTS[lang] dict, Flask webhook that never fails Meta (always 200), and MOCK-by-default client that prints to console when WHATSAPP_TOKEN is missing. Includes interactive reply buttons, demo.py --scripted terminal demo, and 8 unit tests."
     ],
     "tags": ["python", "Flask", "WhatsApp API", "i18n"],
     "imageUrl": "/projects_images/wp-bot.jpg",
@@ -35,11 +29,7 @@
     "title": "LeFiru:Security Analyzer",
     "githubUsername": "JJ343",
     "repoName": "LeFiru-Security-Analyzer",
-    "description": [
-    "Security analysis tool for Excel and Python files. Detects integrity, ", 
-    "security & traceability risks, generates compliance status, and produces JSON",
-     "+ LaTeX/PDF reports. Supports static and COM Excel analysis, Python bytecode/executable" ,
-     "inspection, and customizable test suites. CLI and GUI support."
+    "description": ["Security analysis tool for Excel and Python files. Detects integrity, security & traceability risks, generates compliance status, and produces JSON + LaTeX/PDF reports. Supports static and COM Excel analysis, Python bytecode/executableinspection, and customizable test suites. CLI and GUI support."
 
     ],
     "tags": ["python", "Cibersecurity", "Excel", "Visual Basic Advaced"],
