@@ -10,7 +10,7 @@
     ],
     "tags": ["Java", "Java Spring Boot", "SQL", "PostgreSQL", "Docker", "Swagger"],
     "imageUrl": "/projects_images/api-rest-40k.png",
-    "categories": ["Backend", "featured"]
+    "categories": ["Backend"]
 
  },
  {
@@ -28,7 +28,7 @@
     ],
     "tags": ["python", "Flask", "WhatsApp API", "i18n"],
     "imageUrl": "/projects_images/wp-bot.jpg",
-    "categories": ["Bot", "featured"]
+    "categories": ["Bot"]
 
  },
  {
@@ -44,7 +44,7 @@
     ],
     "tags": ["python", "Cibersecurity", "Excel", "Visual Basic Advaced"],
     "imageUrl": "/projects_images/Lefiru-security-analyzer.png",
-    "category": "Cybersecurity"
+    "categories": ["Cybersecurity", "featured"]
 
  }
 
