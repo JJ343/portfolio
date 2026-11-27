@@ -36,6 +36,16 @@
     "imageUrl": "/projects_images/Lefiru-security-analyzer.png",
     "categories": ["Cybersecurity", "featured"]
 
+ },
+ {
+    "title": "LeFiru:Music player",
+    "githubUsername": "JJ343",
+    "repoName": "LeFiru-music-player",
+    "description": ["Local music player for Android, built with **Kotlin + Jetpack Compose + Media3 (ExoPlayer)"],
+    "tags": ["Music", "Kotlin"],
+    "imageUrl": "/projects_images/Lefiru-music-player.png",
+    "categories": ["Mobile" ]
+
  }
 
 ]
